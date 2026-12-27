@@ -32,7 +32,7 @@ const roles: Role[] = [
   {
     org: "Kappa Theta Pi",
     role: "President & Founding Member",
-    desc: "USC’s professional technology fraternity. We pioneered a student nonprofit consulting program. I helped start the chapter and now lead it. ",
+    desc: "USC’s professional technology fraternity. We pioneered a student nonprofit consulting program. I helped start the chapter and later became its president.",
     date: "2025—2026",
     href: "https://www.ktpusc.com/",
     delay: 80,
@@ -76,12 +76,6 @@ export default function Home() {
         </div>
 
         <div className="hero-text">
-          <div className="hero-eyebrow" data-reveal data-delay="0">
-            <span className="eyebrow">Columbia, SC</span>
-            <span className="dotsep" />
-            <span className="eyebrow">New York Metro</span>
-          </div>
-
           <h1 className="name reveal-name" data-delay="60">
             <span className="nl">
               <span>Luke</span>
@@ -90,24 +84,22 @@ export default function Home() {
               <span>Jannazzo</span>
             </span>
           </h1>
-          <p className="tagline" data-reveal data-delay="230">
-            Student, builder, and leader.
-          </p>
 
+          <p className="lead" data-reveal data-delay="230">
+            I’m a first-generation Computer Engineering student at the
+            University of South Carolina, minoring in Business.
+          </p>
           <p className="lead" data-reveal data-delay="310">
-            I&apos;m a first-generation college student at the University of
-            South Carolina, studying computer engineering with a minor in business.
+            I focus on building ideas into real products and organizations. Over
+            the last few years, I’ve founded a nonprofit, organized a TEDx
+            event, started a professional technology student organization, and
+            helped build an EdTech startup. I’m passionate about
+            organizational leadership and plan to pursue a career in management
+            after graduating in May 2027.
           </p>
           <p className="lead" data-reveal data-delay="375">
-            Most of what I do comes down to{" "}
-            building teams and following through. I&apos;ve built a nonprofit,
-            a student organization, and a startup company from the ground up. I like
-            working across a lot of fronts, and aiming to leave each one
-            better than I found it.
-          </p>
-          <p className="lead" data-reveal data-delay="440">
-            If you're interested in anything I'm working on, I&apos;d
-            love to hear from you.
+            If you’re interested in anything I’m working on, feel free
+            to reach out using my contact information at the bottom of the page.
           </p>
 
           <ul className="links">
