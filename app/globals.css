@@ -58,17 +58,6 @@ body {
   padding: clamp(36px, 7vw, 76px) var(--pad) 48px;
 }
 
-/* ---------- shared type ---------- */
-.eyebrow {
-  font-family: var(--font-ui);
-  font-weight: 600;
-  font-size: 12px;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--ink-faint);
-  margin: 0;
-}
-
 /* ---------- hero ---------- */
 .hero {
   display: grid;
@@ -104,34 +93,12 @@ body {
 .hero-text {
   min-width: 0;
 }
-.hero-eyebrow {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px 14px;
-  align-items: center;
-  margin-bottom: 18px;
-}
-.dotsep {
-  width: 4px;
-  height: 4px;
-  border-radius: 50%;
-  background: var(--line-strong);
-  display: inline-block;
-}
 h1.name {
   font-family: var(--font-display), Georgia, serif;
   font-weight: 400;
   font-size: clamp(46px, 11vw, 76px);
   line-height: 0.98;
   letter-spacing: -0.02em;
-  margin: 0 0 10px;
-}
-.tagline {
-  font-family: var(--font-display), Georgia, serif;
-  font-style: italic;
-  font-weight: 300;
-  font-size: clamp(19px, 4.6vw, 23px);
-  color: var(--ink-soft);
   margin: 0 0 26px;
 }
 .lead {
@@ -154,7 +121,7 @@ h1.name {
 
 /* ---------- primary links ----------
    Editorial hairline pills: transparent on the paper, uppercase micro-labels
-   (echoing .eyebrow / .row-role), accent icons. Hover stays transparent —
+   (echoing .row-role), accent icons. Hover stays transparent —
    just a faint translucent wash, an accent-leaning border, and a lift. */
 .links {
   display: flex;

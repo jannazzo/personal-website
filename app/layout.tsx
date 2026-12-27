@@ -7,10 +7,10 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "Luke Jannazzo",
   description:
-    "Luke Jannazzo — student, builder, and organizer in Columbia, SC. Founder of Inspire Columbia, President of Kappa Theta Pi, COO of LX Aer.",
+    "Luke Jannazzo — student, builder, and organizer. Founder of Inspire Columbia.",
   openGraph: {
     title: "Luke Jannazzo",
-    description: "Student, builder, and organizer in Columbia, SC.",
+    description: "Student, builder, and organizer.",
     type: "website",
   },
 };
